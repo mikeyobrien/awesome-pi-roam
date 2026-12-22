@@ -1,6 +1,8 @@
 # Contributing to Awesome Pi Roam
 
-Open an issue using **Suggest a resource** or send a pull request with one focused change. Search the list and open issues first. For a correction, name the entry, explain what changed and include a public source if available.
+Shared a project or tested a plugin upgrade? [Reply to issue #1](https://github.com/mikeyobrien/awesome-pi-roam/issues/1) with one public link, the Roam version and the step that made the difference. Describe what your collaborator could and couldn’t open, or which test caught a regression. Note costs, required access and any connection to the project (or say “none”). Leave out secrets and private links.
+
+For other suggestions, open an issue using **Suggest a resource** or send a pull request with one focused change. Search the list and open issues first. For a correction, name the entry, explain what changed and include a public source if available.
 
 ## What belongs
 

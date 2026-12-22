@@ -8,6 +8,11 @@ A community guide to [Pi Roam](https://pi.dev/roam), Earendil’s platform for w
 2. **Learn what carries over.** The [official overview](https://docs.earendil.com/pi/latest/roam) explains why an instruction in a project can affect several sessions and how roles control access.
 3. **Try it without extra plugins.** Open a session in a small project and ask: “Trace one user action from the UI to the code that handles it. Cite files and lines. Don’t edit anything.” Check the handoffs against the source. For an interactive version, see Workbench below.
 
+## Walkthroughs
+
+- [Share a release checklist](guides/shared-project.md) — Let a collaborator edit one document, check they can’t read a second, then revoke access.
+- [Test a plugin across Roam versions](guides/plugin-upgrade.md) — Use the Annotations quote test to catch extra line breaks in an unsent reply.
+
 Community entries describe what the authors document, not a compatibility test or security audit. Check the source, required access and supported Roam version before installing.
 
 ## Manage sessions and feedback
@@ -47,4 +52,4 @@ The first three links follow the upstream development branch. Match them to your
 
 ## Contribute
 
-What made a real task easier? [Suggest a resource or fix an entry](CONTRIBUTING.md). A reproducible walkthrough is as welcome as a new plugin.
+What made a real task easier? [Share a reproducible walkthrough, suggest a resource or fix an entry](CONTRIBUTING.md).
