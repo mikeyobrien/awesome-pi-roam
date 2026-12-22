@@ -13,28 +13,28 @@ A community guide to [Pi Roam](https://pi.dev/roam), Earendil’s platform for w
 - [Share a release checklist](guides/shared-project.md) — Let a collaborator edit one document, check they can’t read a second, then revoke access.
 - [Test a plugin across Roam versions](guides/plugin-upgrade.md) — Use the Annotations quote test to catch extra line breaks in an unsent reply.
 
-Community entries describe what the authors document, not a compatibility test or security audit. Check the source, required access and supported Roam version before installing.
+Community entries describe what the authors document, not a compatibility test or security audit. Check the source, required access and supported Roam version before installing. GitHub star counts are cached and don’t measure quality.
 
 ## Manage sessions and feedback
 
-- [Threads](https://github.com/dbachelder/pi-roam-threads) — Separate sessions that need your answer from those still working, without losing the project tree.
-- [Annotations](https://github.com/rolandkakonyi/pi-roam-annotations) — Mark up several passages in a long answer and send one reply with each comment paired to its quote.
-- [Whisper dictation](https://github.com/andornaut/pi-roam-whisper-dictation) — Dictate an editable prompt using a Wyoming Faster Whisper server. Choose the endpoint with your audio in mind.
-- [Discord bridge](https://github.com/badlogic/pi-roam-discord) — Map a channel to a session and its threads to subagents. Anyone who can post there can wake the agent, so limit its tools first.
+- [Threads](https://github.com/dbachelder/pi-roam-threads) — Separate sessions that need your answer from those still working, without losing the project tree. ![GitHub stars for Threads](https://img.shields.io/github/stars/dbachelder/pi-roam-threads?style=flat-square&label=stars)
+- [Annotations](https://github.com/rolandkakonyi/pi-roam-annotations) — Mark up several passages in a long answer and send one reply with each comment paired to its quote. ![GitHub stars for Annotations](https://img.shields.io/github/stars/rolandkakonyi/pi-roam-annotations?style=flat-square&label=stars)
+- [Whisper dictation](https://github.com/andornaut/pi-roam-whisper-dictation) — Dictate an editable prompt using a Wyoming Faster Whisper server. Choose the endpoint with your audio in mind. ![GitHub stars for Whisper dictation](https://img.shields.io/github/stars/andornaut/pi-roam-whisper-dictation?style=flat-square&label=stars)
+- [Discord bridge](https://github.com/badlogic/pi-roam-discord) — Map a channel to a session and its threads to subagents. Anyone who can post there can wake the agent, so limit its tools first. ![GitHub stars for Discord bridge](https://img.shields.io/github/stars/badlogic/pi-roam-discord?style=flat-square&label=stars)
 
 ## Inspect code and results
 
-- [Workbench](https://github.com/Excoriate/pi-roam-workbench) — Follow a request through the code and predict what happens before revealing each step.
-- [Pi Roam Browser](https://github.com/rolandkakonyi/pi-roam-browser) — Reproduce a UI bug in Chromium beside the chat, then point to the element at fault. Use test accounts: sign-ins are shared within a project.
-- [Notebook Studio](https://github.com/lutfikeskin/pi-roam-notebook) — Review saved Jupyter outputs and edit cells in Files. Running Python is optional and owner-only.
-- [Token Cache Meter](https://github.com/Soleone/pi-roam-token-cache-meter) — Check how much session input came from the cache versus how much was uncached.
+- [Workbench](https://github.com/Excoriate/pi-roam-workbench) — Follow a request through the code and predict what happens before revealing each step. ![GitHub stars for Workbench](https://img.shields.io/github/stars/Excoriate/pi-roam-workbench?style=flat-square&label=stars)
+- [Pi Roam Browser](https://github.com/rolandkakonyi/pi-roam-browser) — Reproduce a UI bug in Chromium beside the chat, then point to the element at fault. Use test accounts: sign-ins are shared within a project. ![GitHub stars for Pi Roam Browser](https://img.shields.io/github/stars/rolandkakonyi/pi-roam-browser?style=flat-square&label=stars)
+- [Notebook Studio](https://github.com/lutfikeskin/pi-roam-notebook) — Review saved Jupyter outputs and edit cells in Files. Running Python is optional and owner-only. ![GitHub stars for Notebook Studio](https://img.shields.io/github/stars/lutfikeskin/pi-roam-notebook?style=flat-square&label=stars)
+- [Token Cache Meter](https://github.com/Soleone/pi-roam-token-cache-meter) — Check how much session input came from the cache versus how much was uncached. ![GitHub stars for Token Cache Meter](https://img.shields.io/github/stars/Soleone/pi-roam-token-cache-meter?style=flat-square&label=stars)
 
 ## Choose where work runs
 
-- [Gondolin](https://github.com/badlogic/pi-roam-gondolin) — Give a session a local Linux micro-VM and choose which folders and network hosts to expose. Check host virtualization requirements first.
-- [Fly Sprite](https://github.com/superfly/pi-roam-sprites) — Keep the Roam server in place and run commands on a persistent remote machine. Fork a checkpoint to compare two upgrades; creating or forking a Sprite incurs charges.
-- [llama.cpp router](https://github.com/andornaut/pi-roam-llama-cpp) — Pick chat models from a running router’s catalog without maintaining a separate model list in Roam.
-- [Pi Roam Nix](https://github.com/AodhanHayter/pi-roam-nix) — Pin the Roam server and its command-line tool with a Nix flake. The optional Home Manager service needs Linux and systemd.
+- [Gondolin](https://github.com/badlogic/pi-roam-gondolin) — Give a session a local Linux micro-VM and choose which folders and network hosts to expose. Check host virtualization requirements first. ![GitHub stars for Gondolin](https://img.shields.io/github/stars/badlogic/pi-roam-gondolin?style=flat-square&label=stars)
+- [Fly Sprite](https://github.com/superfly/pi-roam-sprites) — Keep the Roam server in place and run commands on a persistent remote machine. Fork a checkpoint to compare two upgrades; creating or forking a Sprite incurs charges. ![GitHub stars for Fly Sprite](https://img.shields.io/github/stars/superfly/pi-roam-sprites?style=flat-square&label=stars)
+- [llama.cpp router](https://github.com/andornaut/pi-roam-llama-cpp) — Pick chat models from a running router’s catalog without maintaining a separate model list in Roam. ![GitHub stars for llama.cpp router](https://img.shields.io/github/stars/andornaut/pi-roam-llama-cpp?style=flat-square&label=stars)
+- [Pi Roam Nix](https://github.com/AodhanHayter/pi-roam-nix) — Pin the Roam server and its command-line tool with a Nix flake. The optional Home Manager service needs Linux and systemd. ![GitHub stars for Pi Roam Nix](https://img.shields.io/github/stars/AodhanHayter/pi-roam-nix?style=flat-square&label=stars)
 
 ## Build a plugin
 
@@ -43,12 +43,12 @@ The first three links follow the upstream development branch. Match them to your
 - [Hello](https://github.com/earendil-works/pi/tree/main/apps/roam/examples/hello) — Compare the manifest, server, web UI and tests in one small example.
 - [Writing a plugin](https://github.com/earendil-works/pi/blob/main/apps/roam/docs/writing-plugins.md) — Go from an empty folder to a standalone plugin with checks and a release plan. Watch for steps marked planned.
 - [Recipes](https://github.com/earendil-works/pi/blob/main/apps/roam/docs/recipes.md) — Look up a task like defining a workspace type or working with roles, then follow the code and tests.
-- [Bash approvals](https://github.com/badlogic/pi-roam-approvals) — Community example of pausing a command until someone answers an Inbox request. A command review pattern, not a sandbox.
+- [Bash approvals](https://github.com/badlogic/pi-roam-approvals) — Community example of pausing a command until someone answers an Inbox request. A command review pattern, not a sandbox. ![GitHub stars for Bash approvals](https://img.shields.io/github/stars/badlogic/pi-roam-approvals?style=flat-square&label=stars)
 
 ## Find more
 
-- [Awesome Pi Roam Plugins](https://github.com/Zhuocheng-Lang/awesome-pi-roam-plugins) by Zhuocheng-Lang — A plugin-focused list with English and Chinese editions and a section on what doesn’t qualify as a Roam plugin.
-- [Pi Roam Directory](https://github.com/exomoon0/pi-roam-directory) by exomoon0 — Browse by category or use the JSON catalog to explore plugins and apps programmatically.
+- [Awesome Pi Roam Plugins](https://github.com/Zhuocheng-Lang/awesome-pi-roam-plugins) by Zhuocheng-Lang — A plugin-focused list with English and Chinese editions and a section on what doesn’t qualify as a Roam plugin. ![GitHub stars for Awesome Pi Roam Plugins](https://img.shields.io/github/stars/Zhuocheng-Lang/awesome-pi-roam-plugins?style=flat-square&label=stars)
+- [Pi Roam Directory](https://github.com/exomoon0/pi-roam-directory) by exomoon0 — Browse by category or use the JSON catalog to explore plugins and apps programmatically. ![GitHub stars for Pi Roam Directory](https://img.shields.io/github/stars/exomoon0/pi-roam-directory?style=flat-square&label=stars)
 
 ## Contribute
 
