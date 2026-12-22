@@ -1,0 +1,50 @@
+# Awesome Pi Roam
+
+A community guide to [Pi Roam](https://pi.dev/roam), Earendil’s platform for working with agents and other people from a browser. Find a first project, pick a plugin for a specific job, or build your own. Independent and unofficial.
+
+## Start here
+
+1. **Get running.** Choose Pi Roam on the [download page](https://pi.dev/download). For the story behind the browser interface, read [Pi Goes Roaming](https://earendil.com/posts/pi-roam/).
+2. **Learn what carries over.** The [official overview](https://docs.earendil.com/pi/latest/roam) explains why an instruction in a project can affect several sessions and how roles control access.
+3. **Try it without extra plugins.** Open a session in a small project and ask: “Trace one user action from the UI to the code that handles it. Cite files and lines. Don’t edit anything.” Check the handoffs against the source. For an interactive version, see Workbench below.
+
+Community entries describe what the authors document, not a compatibility test or security audit. Check the source, required access and supported Roam version before installing.
+
+## Manage sessions and feedback
+
+- [Threads](https://github.com/dbachelder/pi-roam-threads) — Separate sessions that need your answer from those still working, without losing the project tree.
+- [Annotations](https://github.com/rolandkakonyi/pi-roam-annotations) — Mark up several passages in a long answer and send one reply with each comment paired to its quote.
+- [Whisper dictation](https://github.com/andornaut/pi-roam-whisper-dictation) — Dictate an editable prompt using a Wyoming Faster Whisper server. Choose the endpoint with your audio in mind.
+- [Discord bridge](https://github.com/badlogic/pi-roam-discord) — Map a channel to a session and its threads to subagents. Anyone who can post there can wake the agent, so limit its tools first.
+
+## Inspect code and results
+
+- [Workbench](https://github.com/Excoriate/pi-roam-workbench) — Follow a request through the code and predict what happens before revealing each step.
+- [Pi Roam Browser](https://github.com/rolandkakonyi/pi-roam-browser) — Reproduce a UI bug in Chromium beside the chat, then point to the element at fault. Use test accounts: sign-ins are shared within a project.
+- [Notebook Studio](https://github.com/lutfikeskin/pi-roam-notebook) — Review saved Jupyter outputs and edit cells in Files. Running Python is optional and owner-only.
+- [Token Cache Meter](https://github.com/Soleone/pi-roam-token-cache-meter) — Check how much session input came from the cache versus how much was uncached.
+
+## Choose where work runs
+
+- [Gondolin](https://github.com/badlogic/pi-roam-gondolin) — Give a session a local Linux micro-VM and choose which folders and network hosts to expose. Check host virtualization requirements first.
+- [Fly Sprite](https://github.com/superfly/pi-roam-sprites) — Keep the Roam server in place and run commands on a persistent remote machine. Fork a checkpoint to compare two upgrades; creating or forking a Sprite incurs charges.
+- [llama.cpp router](https://github.com/andornaut/pi-roam-llama-cpp) — Pick chat models from a running router’s catalog without maintaining a separate model list in Roam.
+- [Pi Roam Nix](https://github.com/AodhanHayter/pi-roam-nix) — Pin the Roam server and its command-line tool with a Nix flake. The optional Home Manager service needs Linux and systemd.
+
+## Build a plugin
+
+The first three links follow the upstream development branch. Match them to your installed version.
+
+- [Hello](https://github.com/earendil-works/pi/tree/main/apps/roam/examples/hello) — Compare the manifest, server, web UI and tests in one small example.
+- [Writing a plugin](https://github.com/earendil-works/pi/blob/main/apps/roam/docs/writing-plugins.md) — Go from an empty folder to a standalone plugin with checks and a release plan. Watch for steps marked planned.
+- [Recipes](https://github.com/earendil-works/pi/blob/main/apps/roam/docs/recipes.md) — Look up a task like defining a workspace type or working with roles, then follow the code and tests.
+- [Bash approvals](https://github.com/badlogic/pi-roam-approvals) — Community example of pausing a command until someone answers an Inbox request. A command review pattern, not a sandbox.
+
+## Find more
+
+- [Awesome Pi Roam Plugins](https://github.com/Zhuocheng-Lang/awesome-pi-roam-plugins) by Zhuocheng-Lang — A plugin-focused list with English and Chinese editions and a section on what doesn’t qualify as a Roam plugin.
+- [Pi Roam Directory](https://github.com/exomoon0/pi-roam-directory) by exomoon0 — Browse by category or use the JSON catalog to explore plugins and apps programmatically.
+
+## Contribute
+
+What made a real task easier? [Suggest a resource or fix an entry](CONTRIBUTING.md). A reproducible walkthrough is as welcome as a new plugin.
