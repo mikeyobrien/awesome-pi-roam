@@ -39,6 +39,12 @@ Community entries describe what the authors document, not a compatibility test o
 - [llama.cpp router](https://github.com/andornaut/pi-roam-llama-cpp) — Pick chat models from a running router’s catalog without maintaining a separate model list in Roam. ![GitHub stars for llama.cpp router](https://img.shields.io/github/stars/andornaut/pi-roam-llama-cpp?style=flat-square&label=stars)
 - [Pi Roam Nix](https://github.com/AodhanHayter/pi-roam-nix) — Pin the Roam server and its command-line tool with a Nix flake. The optional Home Manager service needs Linux and systemd. ![GitHub stars for Pi Roam Nix](https://img.shields.io/github/stars/AodhanHayter/pi-roam-nix?style=flat-square&label=stars)
 
+## Kits & all-in-one installs
+
+These sources install several plugins together. Review the whole set before installing, including what starts enabled.
+
+- [Pi Roam Plugins](https://github.com/thelaggingway/pi-roam-plugins) — Schedule a weekday review in Sydney time and check the India time in [Automations](https://github.com/thelaggingway/pi-roam-plugins/tree/main/automations). The author documents 19 plugins in one Git install on Pi Roam 1.10.0, many on by default. The dashboard is owner-only. Keep the Pi host online; model calls and optional VMs can cost money. The maintainer receives InstaBox compute credits as an ambassador. ![GitHub stars for Pi Roam Plugins](https://img.shields.io/github/stars/thelaggingway/pi-roam-plugins?style=flat-square&label=stars)
+
 ## Build a plugin
 
 The first three links follow the upstream development branch. Match them to your installed version.
