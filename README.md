@@ -22,6 +22,7 @@ Community entries describe what the authors document, not a compatibility test o
 - [Whisper dictation](https://github.com/andornaut/pi-roam-whisper-dictation) — Dictate an editable prompt using a Wyoming Faster Whisper server. Choose the endpoint with your audio in mind. ![GitHub stars for Whisper dictation](https://img.shields.io/github/stars/andornaut/pi-roam-whisper-dictation?style=flat-square&label=stars)
 - [Discord bridge](https://github.com/badlogic/pi-roam-discord) — Map a channel to a session and its threads to subagents. Anyone who can post there can wake the agent, so limit its tools first. ![GitHub stars for Discord bridge](https://img.shields.io/github/stars/badlogic/pi-roam-discord?style=flat-square&label=stars)
 - [Automation](https://github.com/badlogic/pi-roam-automation) — Set recurring or one-off timers that wake a session’s main conversation with a task. Requires Pi Roam 1.11+; the rail overview is owner-only and subagents cannot create schedules. ![GitHub stars for Automation](https://img.shields.io/github/stars/badlogic/pi-roam-automation?style=flat-square&label=stars)
+- [Pi Roam Plugins](https://github.com/thelaggingway/pi-roam-plugins) — Schedule a weekday review in Sydney time and check when it runs in India. The host must stay online. Automations installs with 18 other plugins. ![GitHub stars for Pi Roam Plugins](https://img.shields.io/github/stars/thelaggingway/pi-roam-plugins?style=flat-square&label=stars)
 
 ## Inspect code and results
 
