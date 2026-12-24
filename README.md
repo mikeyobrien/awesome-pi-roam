@@ -24,6 +24,7 @@ Community entries describe what the authors document, not a compatibility test o
 - [Discord bridge](https://github.com/badlogic/pi-roam-discord) — Map a channel to a session and its threads to subagents. Anyone who can post there can wake the agent, so limit its tools first. ![GitHub stars for Discord bridge](https://img.shields.io/github/stars/badlogic/pi-roam-discord?style=flat-square&label=stars)
 - [Automation](https://github.com/badlogic/pi-roam-automation) — Set recurring or one-off timers that wake a session’s main conversation with a task. Requires Pi Roam 1.11+; the rail overview is owner-only and subagents cannot create schedules. ![GitHub stars for Automation](https://img.shields.io/github/stars/badlogic/pi-roam-automation?style=flat-square&label=stars)
 - [Vim keys](https://github.com/sudoish/pi-vim) — Select a passage in an answer and quote it into a reply by keyboard. Motions don’t work inside the message box. It listens across the window and depends on page markup that updates can change. ![GitHub stars for Vim keys](https://img.shields.io/github/stars/sudoish/pi-vim?style=flat-square&label=stars)
+- [Questions](https://github.com/sudoish/pi-ask) — Answer an agent’s choices and confirmations by picking in the chat, with its recommendation marked. Requires Pi Roam 1.10+. The model decides when to use it, and a message you write meanwhile waits until you answer or close the card. ![GitHub stars for Questions](https://img.shields.io/github/stars/sudoish/pi-ask?style=flat-square&label=stars)
 
 ## Inspect code and results
 
