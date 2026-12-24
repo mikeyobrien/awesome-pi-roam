@@ -44,6 +44,7 @@ Community entries describe what the authors document, not a compatibility test o
 These sources install several plugins together. Review the whole set before installing, including what starts enabled.
 
 - [Pi Roam Plugins](https://github.com/thelaggingway/pi-roam-plugins) — Schedule a weekday review in Sydney time and check the India time in [Automations](https://github.com/thelaggingway/pi-roam-plugins/tree/main/automations). The author documents 19 plugins in one Git install on Pi Roam 1.10.0, many on by default. The dashboard is owner-only. Keep the Pi host online; model calls and optional VMs can cost money. The maintainer receives InstaBox compute credits as an ambassador. ![GitHub stars for Pi Roam Plugins](https://img.shields.io/github/stars/thelaggingway/pi-roam-plugins?style=flat-square&label=stars)
+- [Pi Roam Plugins](https://github.com/rcarmo/pi-roam-plugins) by rcarmo — Ten plugins in one Git install, each documented in the README: a session plan pane, token and cost ledgers, subscription pacing meters, Office and CAD viewers, 56 themes and a Ghostty terminal pane. All ten ship off by default; enable them one at a time in Settings and toggle them live without restarting the server. The telemetry plugin can export usage data to a remote metrics backend, and it stays off until you turn it on. The README does not state a required Roam version. ![GitHub stars for Pi Roam Plugins (rcarmo)](https://img.shields.io/github/stars/rcarmo/pi-roam-plugins?style=flat-square&label=stars)
 
 ## Build a plugin
 
