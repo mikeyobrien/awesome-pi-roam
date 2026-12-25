@@ -25,6 +25,11 @@ Community entries describe what the authors document, not a compatibility test o
 - [Automation](https://github.com/badlogic/pi-roam-automation) — Set recurring or one-off timers that wake a session’s main conversation with a task. Requires Pi Roam 1.11+; the rail overview is owner-only and subagents cannot create schedules. ![GitHub stars for Automation](https://img.shields.io/github/stars/badlogic/pi-roam-automation?style=flat-square&label=stars)
 - [Vim keys](https://github.com/sudoish/pi-vim) — Select a passage in an answer and quote it into a reply by keyboard. Motions don’t work inside the message box. It listens across the window and depends on page markup that updates can change. ![GitHub stars for Vim keys](https://img.shields.io/github/stars/sudoish/pi-vim?style=flat-square&label=stars)
 
+## Prompting
+
+- [MegaCook](https://github.com/mikeyobrien/megacook) — Forge a rough ticket into one high-conviction, falsifiable prompt with `megacook`, refine it with `recook`, and dispatch it unchanged with `cook` only when you say so. Works entirely in chat; the optional sidepanel shows a 2D kitchen tracking the run’s subagents. The skill itself is plain Markdown with no runtime dependencies and also runs outside Roam. ![GitHub stars for MegaCook](https://img.shields.io/github/stars/mikeyobrien/megacook?style=flat-square&label=stars)
+
+
 ## Inspect code and results
 
 - [Workbench](https://github.com/Excoriate/pi-roam-workbench) — Follow a request through the code and predict what happens before revealing each step. ![GitHub stars for Workbench](https://img.shields.io/github/stars/Excoriate/pi-roam-workbench?style=flat-square&label=stars)
