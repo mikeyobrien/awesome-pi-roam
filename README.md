@@ -24,6 +24,8 @@ Community entries describe what the authors document, not a compatibility test o
 - [Discord bridge](https://github.com/badlogic/pi-roam-discord) — Map a channel to a session and its threads to subagents. Anyone who can post there can wake the agent, so limit its tools first. ![GitHub stars for Discord bridge](https://img.shields.io/github/stars/badlogic/pi-roam-discord?style=flat-square&label=stars)
 - [Automation](https://github.com/badlogic/pi-roam-automation) — Set recurring or one-off timers that wake a session’s main conversation with a task. Requires Pi Roam 1.11+; the rail overview is owner-only and subagents cannot create schedules. ![GitHub stars for Automation](https://img.shields.io/github/stars/badlogic/pi-roam-automation?style=flat-square&label=stars)
 - [Vim keys](https://github.com/sudoish/pi-vim) — Select a passage in an answer and quote it into a reply by keyboard. Motions don’t work inside the message box. It listens across the window and depends on page markup that updates can change. ![GitHub stars for Vim keys](https://img.shields.io/github/stars/sudoish/pi-vim?style=flat-square&label=stars)
+- [Tiles](https://github.com/nwyin/pi-roam-tiles) — Several chats side by side, with documents, widgets, diffs and terminals in tiles. ![GitHub stars for Tiles](https://img.shields.io/github/stars/nwyin/pi-roam-tiles?style=flat-square&label=stars)
+- [Beads](https://github.com/ahanin/pi-roam-beads) — Shows a project's beads (bd) issues beside the conversation, with acting/editing/sharing. ![GitHub stars for Beads](https://img.shields.io/github/stars/ahanin/pi-roam-beads?style=flat-square&label=stars)
 
 ## Prompting
 
@@ -64,6 +66,7 @@ The first three links follow the upstream development branch. Match them to your
 
 - [Awesome Pi Roam Plugins](https://github.com/Zhuocheng-Lang/awesome-pi-roam-plugins) by Zhuocheng-Lang — A plugin-focused list with English and Chinese editions and a section on what doesn’t qualify as a Roam plugin. ![GitHub stars for Awesome Pi Roam Plugins](https://img.shields.io/github/stars/Zhuocheng-Lang/awesome-pi-roam-plugins?style=flat-square&label=stars)
 - [Pi Roam Directory](https://github.com/exomoon0/pi-roam-directory) by exomoon0 — Browse by category or use the JSON catalog to explore plugins and apps programmatically. ![GitHub stars for Pi Roam Directory](https://img.shields.io/github/stars/exomoon0/pi-roam-directory?style=flat-square&label=stars)
+- [Marketplace](https://github.com/followdeKlerk/pi-roam-marketplace) by followdeKlerk — Browse, search and one-click install community plugins from pi-roam-directory, inside Roam. ![GitHub stars for Marketplace](https://img.shields.io/github/stars/followdeKlerk/pi-roam-marketplace?style=flat-square&label=stars)
 
 ## Contribute
 
