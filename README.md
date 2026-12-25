@@ -45,6 +45,7 @@ Community entries describe what the authors document, not a compatibility test o
 - [Fly Sprite](https://github.com/superfly/pi-roam-sprites) — Keep the Roam server in place and run commands on a persistent remote machine. Fork a checkpoint to compare two upgrades; creating or forking a Sprite incurs charges. ![GitHub stars for Fly Sprite](https://img.shields.io/github/stars/superfly/pi-roam-sprites?style=flat-square&label=stars)
 - [llama.cpp router](https://github.com/andornaut/pi-roam-llama-cpp) — Pick chat models from a running router’s catalog without maintaining a separate model list in Roam. ![GitHub stars for llama.cpp router](https://img.shields.io/github/stars/andornaut/pi-roam-llama-cpp?style=flat-square&label=stars)
 - [Pi Roam Nix](https://github.com/AodhanHayter/pi-roam-nix) — Pin the Roam server and its command-line tool with a Nix flake. The optional Home Manager service needs Linux and systemd. ![GitHub stars for Pi Roam Nix](https://img.shields.io/github/stars/AodhanHayter/pi-roam-nix?style=flat-square&label=stars)
+- [Pi Roam Sandbox](https://github.com/rcarmo/pi-roam-sandbox) — Run Pi Roam itself in a Docker container with a sign-in-free web UI and a toolbox its agents can extend. Open mode trusts anyone who can reach the port, so keep it on localhost or a trusted LAN, or use the Caddy mutual-TLS setup; Pi Roam is unpinned and updates when you rebuild. ![GitHub stars for Pi Roam Sandbox](https://img.shields.io/github/stars/rcarmo/pi-roam-sandbox?style=flat-square&label=stars)
 
 ## Kits & all-in-one installs
 
